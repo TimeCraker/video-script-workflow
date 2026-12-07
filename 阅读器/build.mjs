@@ -208,7 +208,7 @@ function innerOrder(rel) {
     return 9;
   }
   const name = rel.split("/").pop();
-  if (name === "agent.md") return 0;
+  if (name === "AGENTS.md") return 0;
   if (name === "outline.md") return 1;
   if (name === "script.md") return 2;
   if (rel.indexOf("生成提示词") >= 0) {
@@ -221,7 +221,7 @@ function innerOrder(rel) {
 /* ---------- 主流程 ---------- */
 async function main() {
   let relPaths = await collectMd(ROOT, "", []);
-  relPaths = relPaths.filter((r) => r !== "agent.md"); // 工作流规范不入阅读器
+  relPaths = relPaths.filter((r) => r !== "AGENTS.md" && r !== "README.md" && !r.startsWith("docs/")); // 工作流规范与仓级文档不入阅读器
   relPaths.sort((a, b) => groupOf(a).order - groupOf(b).order || innerOrder(a) - innerOrder(b) || a.localeCompare(b, "zh"));
 
   console.log("发现 " + relPaths.length + " 个 md 文件:");

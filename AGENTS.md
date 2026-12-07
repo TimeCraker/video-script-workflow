@@ -105,7 +105,7 @@
 ## 八、目录结构约定（当前真实结构）
 
     video-script-workflow/
-    ├── agent.md                    # 本文件：工作流规范
+    ├── AGENTS.md                   # 本文件：工作流规范（供 AI 助手发现与执行）
     ├── characters/                 # ① 全局角色库（跨故事复用）
     │   ├── README.md
     │   └── <角色名>/角色设定.md

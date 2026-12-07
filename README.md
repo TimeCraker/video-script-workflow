@@ -5,7 +5,7 @@
 <br/>
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
-[![Workflow: AI Scripting](https://img.shields.io/badge/Workflow-VidScript%20Agent-F43F5E.svg?style=flat-square)](agent.md)
+[![Workflow: AI Scripting](https://img.shields.io/badge/Workflow-VidScript%20Agent-F43F5E.svg?style=flat-square)](AGENTS.md)
 [![Output: Kling / Runway / Sora](https://img.shields.io/badge/Output-Kling%20%7C%20Runway%20%7C%20Sora-A855F7.svg?style=flat-square)](#核心理念与四层递进结构)
 [![Reader: Local HTML5](https://img.shields.io/badge/Reader-Interactive%20HTML5-38BDF8.svg?style=flat-square)](#-沉浸式阅读器)
 
@@ -37,7 +37,7 @@ AI 视频制作最大的痛点在于「角色不一致」、「分镜缺乏运�
 
 ```tree
 video-script-workflow/
-├── agent.md                      # VidScript 核心导演 Agent 提示词与编剧规范
+├── AGENTS.md                     # VidScript 核心导演 Agent 提示词与编剧规范
 ├── characters/                   # 跨故事持久化角色库
 │   ├── 北村一诚/
 │   ├── 日向步/
@@ -70,7 +70,7 @@ node build.mjs
 
 ## 🤖 与 AI 协作创作
 
-直接将 [`agent.md`](agent.md) 载入你的 AI 编程助手（Claude Code / Antigravity / Cursor / ChatGPT），即可开启视频编剧导演对话流！
+直接将 [`AGENTS.md`](AGENTS.md) 载入你的 AI 编程助手（Claude Code / Antigravity / Cursor / ChatGPT），即可开启视频编剧导演对话流！
 
 ---
 
